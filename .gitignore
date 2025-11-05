@@ -1,0 +1,21 @@
+# Archivos de Visual Studio
+.vs/
+*.vscode/
+*.user
+*.suo
+
+# Compilados y temporales
+bin/
+obj/
+Debug/
+Release/
+*.log
+
+# Archivos de dependencias
+packages/
+*.nuget/
+
+# Configuración del sistema
+*.dbmdl
+*.DS_Store
+Thumbs.db
