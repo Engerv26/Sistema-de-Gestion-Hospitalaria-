@@ -33,6 +33,7 @@ builder.Services.AddCors(options =>
 builder.Services.AddScoped<IAppointmentService, AppointmentService>();
 builder.Services.AddScoped<IPatientService, PatientService>();
 builder.Services.AddScoped<IUserserviService, UserService>();
+builder.Services.AddScoped<IAuthService, AuthService>();
 
 // ==============================
 // 3. Controllers + JSON

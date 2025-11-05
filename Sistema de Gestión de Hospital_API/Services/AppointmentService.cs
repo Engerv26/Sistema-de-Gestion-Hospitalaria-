@@ -15,8 +15,14 @@ namespace Sistema_de_Gestión_de_Hospital_API.Services
         {
             _context = context;
         }
+        public async Task<IEnumerable<Schedule>> GeSchedueltAllAsync() {
 
-        public async Task<IEnumerable<Appointment>> GetAllAsync()
+			return await _context.Schedules
+			  
+			   .ToListAsync();
+
+		}
+		public async Task<IEnumerable<Appointment>> GetAllAsync()
         {
             return await _context.Appointments
                 .Include(a => a.Patient)

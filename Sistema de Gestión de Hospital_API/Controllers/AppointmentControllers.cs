@@ -24,9 +24,15 @@ namespace Sistema_de_Gestión_de_Hospital_API.Controllers
             var appointments = await _appointmentService.GetAllAsync();
             return Ok(appointments);
         }
-
-        // GET: api/appointments/5
-        [HttpGet("{id:int}")]
+		// GET: api/appointments
+		[HttpGet("Schedule")]
+		public async Task<ActionResult<IEnumerable<Appointment>>> GetAllSchedule()
+		{
+			var appointments = await _appointmentService.GeSchedueltAllAsync();
+			return Ok(appointments);
+		}
+		// GET: api/appointments/5
+		[HttpGet("{id:int}")]
         public async Task<ActionResult<Appointment>> GetById(int id)
         {
             var appointment = await _appointmentService.GetByIdAsync(id);
